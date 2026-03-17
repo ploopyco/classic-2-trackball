@@ -92,6 +92,12 @@ Note that some of these pictures were taken at different times, so they may show
 
 ### Step 5
 
+<div style="background-color: #ffb3b3; color: #333; padding: 15px; border-radius: 5px; margin-bottom: 10px; display: flex; align-items: center;">
+  <span style="font-size: 20px; margin-right: 10px;">
+    🚨 <strong>Reminder:</strong> Ploopy's limited warranty does <strong>NOT</strong> cover damage due to incorrect soldering. If you don't feel confident, practice first, or ask someone who is experienced.
+  </span>
+</div>
+
 - 💡 You're going to solder the sensor to the PCB in this step. Consider soldering a single pin while the Base PCB is upside down, specifically the pin *directly opposite* of the "1" designator (*see 📷 Figure 5.1*). After that, consider flipping the Base PCB so that it's right-side up and solder the rest of the pins. This ensures that the PMW-3360 is guaranteed to be in the right orientation.
 - ➡️ Solder the PMW-3360 to the Base PCB.
 - 💡 There are two small tabs of orange tape covering the sensors main holes. These protect the sensor from dust ingress during processing.
